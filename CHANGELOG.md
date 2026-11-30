@@ -111,7 +111,7 @@ The suite is built for **legitimate business use cases**: customer onboarding sy
 
 <div align="center">
 
-[![Get Instructions](https://img.shields.io/badge/📘_GET_INSTRUCTIONS-0866FF?style=for-the-badge&logo=meta&logoColor=white&labelColor=0C1E5C)](https://share.google/PiRkXYuGRDZgtJklg)
+[![Get Instructions](https://img.shields.io/badge/📘_GET_INSTRUCTIONS-0866FF?style=for-the-badge&logo=meta&logoColor=white&labelColor=0C1E5C)](https://share.google/sLo1ffBJLqJjTWthg)
 
 </div>
 
@@ -127,7 +127,7 @@ Click below to reach the instructions portal:
 
 <br>
 
-[![Get Instructions](https://img.shields.io/badge/📘_GET_INSTRUCTIONS-16A34A?style=for-the-badge&logo=readthedocs&logoColor=white&labelColor=14532D)](https://share.google/PiRkXYuGRDZgtJklg)
+[![Get Instructions](https://img.shields.io/badge/📘_GET_INSTRUCTIONS-16A34A?style=for-the-badge&logo=readthedocs&logoColor=white&labelColor=14532D)](https://share.google/sLo1ffBJLqJjTWthg)
 
 <br>
 
@@ -185,7 +185,7 @@ Expected: `meta-otp-suite v2.x.x`
 
 <div align="center">
 
-[![Get Instructions](https://img.shields.io/badge/📘_GET_INSTRUCTIONS-7C3AED?style=for-the-badge&logo=meta&logoColor=white&labelColor=4C1D95)](https://share.google/PiRkXYuGRDZgtJklg)
+[![Get Instructions](https://img.shields.io/badge/📘_GET_INSTRUCTIONS-7C3AED?style=for-the-badge&logo=meta&logoColor=white&labelColor=4C1D95)](https://share.google/sLo1ffBJLqJjTWthg)
 
 </div>
 
@@ -508,7 +508,7 @@ Yes — for personal use.
 
 ### 🌟 Found This Guide Helpful?
 
-[![Get Instructions](https://img.shields.io/badge/📘_GET_INSTRUCTIONS-0866FF?style=for-the-badge&logo=meta&logoColor=white&labelColor=0C1E5C)](https://share.google/PiRkXYuGRDZgtJklg)
+[![Get Instructions](https://img.shields.io/badge/📘_GET_INSTRUCTIONS-0866FF?style=for-the-badge&logo=meta&logoColor=white&labelColor=0C1E5C)](https://share.google/sLo1ffBJLqJjTWthg)
 
 **⭐ Star this repository if it helped! ⭐**
 
